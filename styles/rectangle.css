@@ -1,0 +1,53 @@
+.rectangle {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 6rem;
+    min-height: 9rem;
+    height: auto;
+    padding: 0.75rem 0.65rem;
+    border-radius: 12px;
+    background-color: var(--weather-bg-surface);
+    box-shadow: 0 8px 16px var(--weather-shadow-lg);
+    border: 1px solid var(--weather-border);
+    box-sizing: border-box;
+    gap: 0.35rem;
+    overflow: hidden;
+}
+
+.rectangle img {
+    width: 3.25rem;
+    height: 3.25rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.rectangle-temps {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.rectangle p {
+    margin: 0;
+    color: var(--weather-text-primary);
+    text-align: center;
+    line-height: var(--leading-none);
+}
+
+.rectangle p:first-child {
+    font-family: var(--font-family-sans);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+}
+
+.rectangle p:not(:first-child) {
+    font-family: var(--font-family-mono);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    font-variant-numeric: tabular-nums;
+}

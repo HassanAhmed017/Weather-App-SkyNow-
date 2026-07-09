@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "./typography.css";
+@import "./responsive.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-family-sans);
+    --font-sans: var(--font-family-sans);
+    --font-mono: var(--font-family-mono);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    /* Weather app palette */
+    --weather-bg-base: oklch(0.17 0.035 264);
+    --weather-bg-surface: oklch(0.23 0.028 264);
+    --weather-bg-elevated: oklch(0.28 0.024 264);
+    --weather-bg-overlay-05: oklch(0.93 0.012 264 / 5%);
+    --weather-bg-overlay-08: oklch(0.93 0.012 264 / 8%);
+    --weather-bg-overlay-10: oklch(0.93 0.012 264 / 10%);
+    --weather-bg-overlay-15: oklch(0.93 0.012 264 / 15%);
+    --weather-bg-overlay-20: oklch(0.93 0.012 264 / 20%);
+    --weather-bg-overlay-30: oklch(0.93 0.012 264 / 30%);
+    --weather-bg-overlay-40: oklch(0.93 0.012 264 / 40%);
+    --weather-bg-overlay-50: oklch(0.93 0.012 264 / 50%);
+    --weather-text-primary: oklch(0.93 0.012 264);
+    --weather-text-secondary: oklch(0.78 0.015 264);
+    --weather-text-muted: oklch(0.55 0.02 264);
+    --weather-border: oklch(0.38 0.045 264);
+    --weather-border-subtle: oklch(0.93 0.012 264 / 18%);
+    --weather-border-focus: oklch(0.93 0.012 264 / 35%);
+    --weather-accent: oklch(0.58 0.18 264);
+    --weather-shadow: oklch(0.12 0.04 264 / 8%);
+    --weather-shadow-lg: oklch(0.12 0.04 264 / 12%);
+
+    --background: oklch(0.98 0.005 264);
+    --foreground: oklch(0.18 0.01 264);
+    --card: oklch(0.98 0.005 264);
+    --card-foreground: oklch(0.18 0.01 264);
+    --popover: oklch(0.98 0.005 264);
+    --popover-foreground: oklch(0.18 0.01 264);
+    --primary: oklch(0.22 0.01 264);
+    --primary-foreground: oklch(0.96 0.008 264);
+    --secondary: oklch(0.95 0.006 264);
+    --secondary-foreground: oklch(0.22 0.01 264);
+    --muted: oklch(0.95 0.006 264);
+    --muted-foreground: oklch(0.52 0.015 264);
+    --accent: oklch(0.95 0.006 264);
+    --accent-foreground: oklch(0.22 0.01 264);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.88 0.008 264);
+    --input: oklch(0.88 0.008 264);
+    --ring: oklch(0.68 0.02 264);
+    --chart-1: oklch(0.84 0.01 264);
+    --chart-2: oklch(0.52 0.015 264);
+    --chart-3: oklch(0.42 0.018 264);
+    --chart-4: oklch(0.35 0.02 264);
+    --chart-5: oklch(0.26 0.022 264);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.96 0.008 264);
+    --sidebar-foreground: oklch(0.18 0.01 264);
+    --sidebar-primary: oklch(0.22 0.01 264);
+    --sidebar-primary-foreground: oklch(0.96 0.008 264);
+    --sidebar-accent: oklch(0.95 0.006 264);
+    --sidebar-accent-foreground: oklch(0.22 0.01 264);
+    --sidebar-border: oklch(0.88 0.008 264);
+    --sidebar-ring: oklch(0.68 0.02 264);
+}
+
+.dark {
+    --background: oklch(0.17 0.035 264);
+    --foreground: oklch(0.93 0.012 264);
+    --card: oklch(0.23 0.028 264);
+    --card-foreground: oklch(0.93 0.012 264);
+    --popover: oklch(0.23 0.028 264);
+    --popover-foreground: oklch(0.93 0.012 264);
+    --primary: oklch(0.58 0.18 264);
+    --primary-foreground: oklch(0.96 0.008 264);
+    --secondary: oklch(0.28 0.024 264);
+    --secondary-foreground: oklch(0.93 0.012 264);
+    --muted: oklch(0.28 0.024 264);
+    --muted-foreground: oklch(0.68 0.018 264);
+    --accent: oklch(0.28 0.024 264);
+    --accent-foreground: oklch(0.93 0.012 264);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(0.93 0.012 264 / 12%);
+    --input: oklch(0.93 0.012 264 / 16%);
+    --ring: oklch(0.52 0.02 264);
+    --chart-1: oklch(0.84 0.01 264);
+    --chart-2: oklch(0.52 0.015 264);
+    --chart-3: oklch(0.42 0.018 264);
+    --chart-4: oklch(0.35 0.02 264);
+    --chart-5: oklch(0.26 0.022 264);
+    --sidebar: oklch(0.23 0.028 264);
+    --sidebar-foreground: oklch(0.93 0.012 264);
+    --sidebar-primary: oklch(0.58 0.18 264);
+    --sidebar-primary-foreground: oklch(0.96 0.008 264);
+    --sidebar-accent: oklch(0.28 0.024 264);
+    --sidebar-accent-foreground: oklch(0.93 0.012 264);
+    --sidebar-border: oklch(0.93 0.012 264 / 12%);
+    --sidebar-ring: oklch(0.52 0.02 264);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: var(--font-family-sans);
+    font-size: var(--text-base);
+    font-weight: var(--font-normal);
+    line-height: var(--leading-normal);
+    }
+  html {
+    @apply font-sans;
+    font-family: var(--font-family-sans);
+    }
+}
+
+body {
+  background-color: var(--weather-bg-base);
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: var(--weather-text-primary);
+}

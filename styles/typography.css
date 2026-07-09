@@ -1,0 +1,110 @@
+:root {
+  --font-family-sans: "Geist Variable", system-ui, sans-serif;
+  --font-family-mono: "Geist Mono Variable", ui-monospace, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-display: 5rem;
+
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --leading-none: 1;
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+
+  --tracking-tight: -0.03em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+}
+
+.type-display {
+  font-family: var(--font-family-mono);
+  font-size: clamp(2.75rem, 10vw, var(--text-display));
+  font-weight: var(--font-medium);
+  line-height: var(--leading-none);
+  letter-spacing: var(--tracking-tight);
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+.type-city {
+  font-family: var(--font-family-sans);
+  font-size: clamp(1.375rem, 5vw, var(--text-4xl));
+  font-weight: var(--font-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+}
+
+.type-date {
+  font-family: var(--font-family-sans);
+  font-size: var(--text-base);
+  font-weight: var(--font-light);
+  line-height: var(--leading-normal);
+  color: var(--weather-text-secondary);
+  margin: 0;
+}
+
+.error-state {
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.error-state-card {
+  max-width: 480px;
+  width: 100%;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.error-state-title {
+  font-family: var(--font-family-sans);
+  font-size: clamp(1.375rem, 4vw, var(--text-3xl));
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  margin: 0 0 0.75rem;
+}
+
+.error-state-message {
+  font-family: var(--font-family-sans);
+  font-size: var(--text-base);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-normal);
+  color: var(--weather-text-secondary);
+  margin: 0 0 1.25rem;
+}
+
+.error-state-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-sans);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+  border-radius: 8px;
+  background: var(--weather-bg-surface);
+  color: var(--weather-text-primary);
+}
+
+.error-state-button p {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
