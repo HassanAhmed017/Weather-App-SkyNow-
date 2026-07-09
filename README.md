@@ -8,7 +8,7 @@ SkyNow is a responsive weather web app where you search any city and see current
 
 ## Live demo
 
-> Add your deployed URL here after publishing (e.g. Vercel, Netlify, GitHub Pages).
+https://weather-app-sky-now.vercel.app/
 
 ## Features
 
